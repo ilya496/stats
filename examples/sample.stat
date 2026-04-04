@@ -1,4 +1,4 @@
-= 1 Základní poznatky o výrocích a množinách
+= 1 Základní poznatky o výrocích a množinách [total=20]
 == 1.1 Výrok, operace s výroky
 1 0.75 1.00
 2 1.00
@@ -29,11 +29,11 @@
 19 1.00
 20 1.00
 
-= 2 Základní typy rovnic a nerovnic
+= 2 Základní typy rovnic a nerovnic [total=60]
 == 2.1 Lineární rovnice a nerovnice
 1 1.00
 
-== 2.2 Rovnice a nerovnice v součinovém tvaru 
+== 2.2 Rovnice a nerovnice v součinovém tvaru
 2 1.00
 
 == 2.3 Rovnice a nerovnice v podílovém tvaru
@@ -73,8 +73,8 @@
 
 == 2.19 Slovní úlohy
 
-= 3 Rovnice s parametrem
-== 3.1 Lineární rovnice s parametrem
+= 3 Rovnice s parametrem [total=20]
+== 3.1 Lineární rovnice s parametrem 
 
 == 3.2 Rovnice s neznámou ve jmenovateli
 
@@ -88,7 +88,7 @@
 
 == 3.7 Neznámá ve jmenovateli (po úpravě kvadratická rovnice)
 
-= 4 Funkce
+= 4 Funkce [total=90]
 == 4.1 Definice funkce
 
 == 4.2 Rovnost funkcí 
@@ -119,13 +119,13 @@
 
 == 4.15 Inverzní funkce
 
-= 5 Exponenciální a logaritmické rovnice a nerovnice
+= 5 Exponenciální a logaritmické rovnice a nerovnice [total=40]
 == 5.1 Exponenciální rovnice
 == 5.2 Logaritmické rovnice
 == 5.3 Exponenciální nerovnice
 == 5.4 Logaritmické nerovnice
 
-= 6 Goniometrické funkce a trigonometrie
+= 6 Goniometrické funkce a trigonometrie [total=110]
 == 6.1 Velikost úhlu — míra stupňová, míra oblouková
 == 6.2 Orientovaný úhel
 == 6.3 Hodnoty goniometrických funkcí y = sin x, y = cos x
@@ -146,11 +146,11 @@
 == 6.18 Vzorce pro poloměry kružnic trojúhelníku opsané a vepsané
 == 6.19 Pravidelné mnohoúhelníky
 
-= 7 Goniometrické rovnice a nerovnice
+= 7 Goniometrické rovnice a nerovnice [total=30]
 == 7.1 Goniometrické rovnice
 == 7.2 Goniometrické nerovnice
 
-= 8 Mocninné funkce, lineární lomená funkce
+= 8 Mocninné funkce, lineární lomená funkce [total=60]
 == 8.1 Grafy mocninných funkcí
 == 8.2 Grafy lineární lomené funkce
 == 8.3 Inverzní funkce k funkcím mocninným
@@ -160,7 +160,7 @@
 == 8.7 Počítání s mocninami s racionálním exponentem
 == 8.8 Úpravy výrazů obsahujících mocniny a odmocniny
 
-= 9 Posloupnosti a řady
+= 9 Posloupnosti a řady [total=90]
 == 9.1 Způsoby zadání posloupnosti
 == 9.2 Vlastnosti posloupností
 == 9.3 Aritmetická, geometrická posloupnost
@@ -168,7 +168,7 @@
 == 9.5 Užití geometrické posloupnosti
 == 9.6 Nekonečná geometrická řada
 
-= 10 Geometrie - konstrukční úlohy
+= 10 Geometrie - konstrukční úlohy [total=80]
 == 10.1 Základní typy bodových množin
 == 10.2 Tečna z bodu ke kružnici
 == 10.3 Konstrukce kružnic požadovaných vlastností
@@ -180,7 +180,7 @@
 == 10.9 Stejnolehlost
 == 10.10 Skládání rotace a stejnolehlosti
 
-= 11 Geometrie - výpočty
+= 11 Geometrie - výpočty [total=60]
 == 11.1 Trojúhelníková nerovnost
 == 11.2 Úhly střídavé, souhlasné, vedlejší, vrcholové
 == 11.3 Úhly v trojúhelníku
@@ -191,7 +191,7 @@
 == 11.8 Mocnost bodu ke kružnici
 == 11.9 Aritmetický a geometrický průměr
 
-= 12 Stereometrie
+= 12 Stereometrie [total=90]
 == 12.1 Vzájemná poloha dvou přímek, přímky a roviny, dvou rovin, tří rovin
 == 12.2 Řezy
 == 12.3 Průnik dvou rovin
@@ -210,7 +210,7 @@
 == 12.16 Obsah řezu
 == 12.17 Objemy a povrchy těles
 
-= 13 Vektory
+= 13 Vektory [total=60]
 == 13.1 Vektor, souřadnice vektoru
 == 13.2 Sčítání a odčítání vektorů, násobek vektoru
 == 13.3 Lineární kombinace vektorů
@@ -220,7 +220,7 @@
 == 13.7 Vektorový součin dvou vektorů u × v
 == 13.8 Smíšený součin tří vektorů (u × v) · w
 
-= 14 Analytická geometrie v rovině
+= 14 Analytická geometrie v rovině [total=140]
 == 14.1 Rovnice přímky
 == 14.2 Úsečka, polopřímka, polorovina
 == 14.3 Vzájemná poloha přímek
@@ -230,7 +230,7 @@
 == 14.7 Další úlohy
 == 14.8 Vyšetřování množin bodů dané vlastnosti
 
-= 15 Analytická geometrie v prostoru
+= 15 Analytická geometrie v prostoru [total=100]
 == 15.1 Přímka v prostoru
 == 15.2 Vzájemná poloha přímek v prostoru
 == 15.3 Rovina
@@ -248,7 +248,7 @@
 == 15.15 Další úlohy
 == 15.16 Úlohy na tělesech
 
-= 16 Kuželosečky
+= 16 Kuželosečky [total=120]
 == 16.1 Kružnice
 == 16.2 Elipsa
 == 16.3 Hyperbola
@@ -264,7 +264,7 @@
 == 16.13 Další úlohy
 == 16.14 Vyšetřování množin bodů dané vlastnosti
 
-= 17 Komplexní čísla
+= 17 Komplexní čísla [total=70]
 == 17.1 Algebraický tvar komplexního čísla
 == 17.2 Mocniny imaginární jednotky i
 == 17.3 Znázornění komplexních čísel v Gaussově rovině
@@ -277,7 +277,7 @@
 == 17.10 Kvadratická rovnice v množině komplexních čísel
 == 17.11 Binomická rovnice
 
-= 18 Kombinatorika a binomická věta
+= 18 Kombinatorika a binomická věta [total=110]
 == 18.1 Faktoriál čísla — n!
 == 18.2 Kombinační číslo, vlastnosti kombinačních čísel
 == 18.3 Rovnice a nerovnice s kombinačními čísly
@@ -290,7 +290,7 @@
 == 18.10 Binomická věta
 == 18.11 Důkaz matematickou indukcí
 
-= 19 Diferenciální počet a integrální počet
+= 19 Diferenciální počet a integrální počet [total=140]
 == 19.1 Limita funkce ve vlastním bodě
 == 19.2 Limita funkce v nevlastním bodě
 == 19.3 Jednostranné limity
@@ -309,6 +309,6 @@
 == 19.16 Obsah rovinného obrazce
 == 19.17 Objem rotačního tělesa
 
-= 20 Pravděpodobnost a statistika
+= 20 Pravděpodobnost a statistika [total=70]
 == 20.1 Definice pravděpodobnosti, vlastnosti pravděpodobnosti, binomické rozdělení
 == 20.2 Aritmetický průměr, modus, medián, směrodatná odchylka, variační koeficient

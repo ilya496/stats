@@ -86,9 +86,26 @@ namespace statapp {
 
         void render_category(std::ostream& out, const Category& c, bool color, bool last) {
             out << (last ? "└── " : "├── ");
-            out << colorize(color, Ansi::magenta, c.title) << "  "
+
+            double done = 0.0;
+            for (const auto& s : c.subcategories)
+                for (const auto& t : s.tasks)
+                    done += t.work;
+
+            std::string suffix;
+            if (c.total.has_value()) {
+                std::ostringstream oss;
+                oss << " ("
+                    << done << " / " << c.total.value()
+                    << ")";
+                suffix = oss.str();
+            }
+
+            out << colorize(color, Ansi::magenta, c.title)
+                << colorize(color, Ansi::dim, suffix) << "  "
                 << colorize(color, Ansi::cyan, pct(c.work)) << " "
-                << colorize(color, Ansi::green, bar(c.work)) << '\n';
+                << colorize(color, Ansi::green, bar(c.work))
+                << '\n';
 
             const std::string prefix = last ? "    " : "│   ";
             for (std::size_t i = 0; i < c.subcategories.size(); ++i) {
@@ -100,6 +117,28 @@ namespace statapp {
             if (result.categories.empty()) {
                 return 0.0;
             }
+
+            bool all_have_total = true;
+            double weighted_sum = 0.0;
+            double total_sum = 0.0;
+
+            for (const auto& c : result.categories) {
+                if (!c.total.has_value()) {
+                    all_have_total = false;
+                    break;
+                }
+            }
+
+            if (all_have_total) {
+                for (const auto& c : result.categories) {
+                    double total = static_cast<double>(c.total.value());
+                    weighted_sum += c.work * total;
+                    total_sum += total;
+                }
+                return total_sum > 0.0 ? weighted_sum / total_sum : 0.0;
+            }
+
+            // fallback (original behavior)
             double sum = 0.0;
             for (const auto& c : result.categories) {
                 sum += c.work;

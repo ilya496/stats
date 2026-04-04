@@ -8,6 +8,7 @@
 #include <sstream>
 #include <string>
 #include <vector>
+#include <regex>
 
 namespace statapp {
     namespace {
@@ -111,6 +112,18 @@ namespace statapp {
             return sum / static_cast<double>(values.size());
         }
 
+        std::optional<int> parse_total(std::string& line) {
+            std::regex re(R"(\[total=(\d+)\])");
+            std::smatch match;
+
+            if (std::regex_search(line, match, re)) {
+                int val = std::stoi(match[1]);
+                line = std::regex_replace(line, re, "");
+                if (val > 0) return val;
+            }
+            return std::nullopt;
+        }
+
     } // namespace
 
     ParseResult parse_stat_file(const std::string& path) {
@@ -167,13 +180,15 @@ namespace statapp {
 
             if (line.rfind("=", 0) == 0) {
                 std::string rest = trim(line.substr(1));
+                auto total = parse_total(rest);
                 if (rest.empty()) {
                     warn(result, line_no, "Empty category heading.");
                     continue;
                 }
                 result.categories.push_back(Category{});
                 auto& cat = result.categories.back();
-                cat.title = rest;
+                cat.title = trim(rest);
+                cat.total = total;
                 current_category = &cat;
                 current_subcategory = nullptr;
                 continue;
@@ -232,7 +247,22 @@ namespace statapp {
                 sub_values.push_back(sub.work);
             }
 
-            category.work = average_of(sub_values);
+            if (category.total.has_value()) {
+                double sum = 0.0;
+
+                for (auto& sub : category.subcategories) {
+                    for (auto& task : sub.tasks) {
+                        sum += task.work;
+                    }
+                }
+
+                category.work = category.total.value() > 0
+                    ? std::min(sum / category.total.value(), 1.0)
+                    : 0.0;
+            }
+            else {
+                category.work = average_of(sub_values);
+            }
         }
     }
 
